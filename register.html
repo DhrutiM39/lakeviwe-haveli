@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register – Lakeview Haveli</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+   .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color:#003366;
+  padding: 1rem 2rem;
+  z-index: 10;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  padding: 6px 10px;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+
+    .main-content {
+      flex: 1;
+      padding: 40px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 50px;
+    }
+
+    .register-box {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+      width: 400px;
+    }
+
+    .register-box h2 {
+      margin-top: 0;
+      color: #003366;
+    }
+
+    .register-box label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+      color:#003366;
+    }
+
+    .register-box input[type="text"],
+    .register-box input[type="email"],
+    .register-box input[type="tel"],
+    .register-box input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .register-box input[type="checkbox"] {
+      margin-top: 15px;
+    }
+
+    .register-box a {
+      color: #003366;
+      text-decoration: none;
+    }
+
+    .register-box button {
+      margin-top: 20px;
+      background-color: #003366;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 100%;
+      font-size: 16px;
+    }
+
+    
+   .footer {
+  background-color: #003366;
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.95rem;
+  z-index: 10;
+  color: #fff;
+}
+
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+      <div class="logo">Lakeview Haveli</div>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="rooms.html">Rooms</a></li>
+        <li><a href="amenities.html">Amenities</a></li>
+        <li><a href="nearby.html">Nearby Attractions</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="dining.html">Dining</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="booking.html">Book Now</a></li>
+      </ul>
+    </nav>
+
+  <div class="main-content">
+    <div class="register-box">
+      <p><i>Join Lakeview Haveli and unlock exclusive offers, faster check-ins, and a personalized stay experience.</i></p>
+
+      <form id="registerForm" action="register.php" method="POST">
+
+        <h2>Register Now</h2>
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mobile">Mobile Number:</label>
+        <input type="tel" id="mobile" name="mobile" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+
+        <label for="confirm-password">Confirm Password:</label>
+        <input type="password" id="confirm-password" name="confirm-password" required>
+
+        <input type="checkbox" required> I agree to the <a href="terms.html" target="_blank">Terms & Conditions</a>
+
+        <p>Already have an account? <a href="login.html">Login</a></p>
+
+        <button type="submit">Register</button>
+      </form>
+    </div>
+
+   
+  </div>
+
+ <footer class="footer">
+      <p>&copy; 2025 Lakeview Haveli. All rights reserved.</p>
+      <p>📍 Udaipur, Rajasthan | 📞 +91-9558140536 | 📧 info@lakeviewhaveli.com</p>
+    </footer>
+
+
+</body>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const form = document.querySelector("form");
+  const password = document.getElementById("password");
+  const confirmPassword = document.getElementById("confirm-password");
+
+  
+  const strengthText = document.createElement("p");
+  strengthText.style.marginTop = "5px";
+  password.insertAdjacentElement("afterend", strengthText);
+
+  function checkStrength(pwd) {
+    let strength = 0;
+    if (pwd.length >= 8) strength++;
+    if (/[A-Z]/.test(pwd)) strength++;
+    if (/[a-z]/.test(pwd)) strength++;
+    if (/[0-9]/.test(pwd)) strength++;
+    if (/[@$!%*#?&]/.test(pwd)) strength++;
+
+    switch (strength) {
+      case 0:
+      case 1:
+      case 2:
+        strengthText.textContent = "Weak Password";
+        strengthText.style.color = "red";
+        break;
+      case 3:
+      case 4:
+        strengthText.textContent = "Moderate Password";
+        strengthText.style.color = "orange";
+        break;
+      case 5:
+        strengthText.textContent = "Strong Password";
+        strengthText.style.color = "green";
+        break;
+    }
+  }
+
+  password.addEventListener("input", () => {
+    checkStrength(password.value);
+  });
+
+  form.addEventListener("submit", function (e) {
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const mobile = document.getElementById("mobile").value.trim();
+    const pwd = password.value;
+    const confirmPwd = confirmPassword.value;
+
+ 
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const mobilePattern = /^[6-9]\d{9}$/;
+
+    if (name === "" || email === "" || mobile === "" || pwd === "" || confirmPwd === "") {
+      alert("All fields are required!");
+      e.preventDefault();
+      return;
+    }
+
+    if (!emailPattern.test(email)) {
+      alert("Please enter a valid email address.");
+      e.preventDefault();
+      return;
+    }
+
+    if (!mobilePattern.test(mobile)) {
+      alert("Please enter a valid 10-digit Indian mobile number.");
+      e.preventDefault();
+      return;
+    }
+
+    if (pwd.length < 8) {
+      alert("Password must be at least 8 characters long.");
+      e.preventDefault();
+      return;
+    }
+
+    if (pwd !== confirmPwd) {
+      alert("Passwords do not match.");
+      e.preventDefault();
+      return;
+    }
+
+   
+    alert("Registration successful!");
+  });
+});
+</script>
+
+</html>

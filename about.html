@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us – Lakeview Haveli</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Navbar */
+   .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #003366;
+  padding: 10px 20px;
+  font-family: 'Cambria', serif;
+}
+
+.nav-brand {
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #f5f5f5;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  text-decoration: underline;
+}
+
+
+    /* Welcome Section */
+    .welcome-section {
+      text-align: center;
+      padding: 40px 20px;
+      background-color: #f5f5f5;
+    }
+
+    .welcome-section h1 {
+      color: #115599;
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .welcome-section p {
+      font-size: 18px;
+      color: #333;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    /* About Feature Boxes */
+    .about-boxes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 40px 60px;
+    }
+
+    .box {
+      background-color: #003366;
+      color: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+      text-align: center;
+    }
+
+    .box:hover {
+      transform: translateY(-5px);
+    }
+
+    /* Footer */
+    .footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+      font-size: 14px;
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+
+ <nav class="navbar">
+  <div class="nav-brand">🏨 Lakeview Haveli</div>
+  <ul class="nav-links">
+    <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="rooms.html">Rooms</a></li>
+        <li><a href="amenities.html">Amenities</a></li>
+        <li><a href="nearby.html">Nearby Attractions</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="dining.html">Dining</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="booking.html">Book Now</a></li>
+  </ul>
+</nav>
+
+  <!-- Welcome Section -->
+  <section class="welcome-section">
+    <h1>About Lakeview Haveli</h1>
+    <p>Where tradition meets tranquility – discover the legacy, charm, and vision behind our lakeside heritage retreat.</p>
+  </section>
+
+  <!-- Feature Boxes -->
+  <section class="about-boxes">
+    <div class="box">
+      <h3>Our Heritage</h3>
+      <p>Lakeview Haveli was founded in 1990 as a family guesthouse and transformed into a boutique heritage stay rooted in royal Rajasthani traditions.</p>
+    </div>
+    <div class="box">
+      <h3>Mission & Vision</h3>
+      <p>We aim to offer every guest the perfect blend of cultural elegance and modern luxury in the heart of Udaipur.</p>
+    </div>
+    <div class="box">
+      <h3>Royal Experience</h3>
+      <p>Enjoy authentic hospitality, stunning lake views, traditional decor, and world-class amenities fit for royalty.</p>
+    </div>
+    <div class="box">
+      <h3>Why Choose Us</h3>
+      <p>With personalized service, heritage architecture, and unmatched comfort, we’re not just a stay – we’re an experience.</p>
+    </div>
+  </section>
+  <div class="box">
+  <h3>Our Heritage</h3>
+  <p>Lakeview Haveli was founded in 1990 as a family guesthouse and transformed into a boutique heritage stay rooted in royal Rajasthani traditions.</p>
+  <p><strong>History:</strong> Originally built as a private estate in the 1800s, the haveli has witnessed generations of royal celebrations and now stands restored to host travelers from around the world.</p>
+</div>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Lakeview Haveli. All rights reserved.</p>
+    <p>📍 Udaipur, Rajasthan | 📞 +91-9558140536 | 📧 info@lakeviewhaveli.com</p>
+  </footer>
+
+</body>
+</html>

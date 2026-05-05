@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lakeview Haveli</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html, body {
+      height: 100%;
+      font-family: 'Georgia', serif;
+    }
+    nav {
+      background-color:  #003366;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      
+    }
+
+    nav h1 {
+      color: #fff;
+      font-size: 24px;
+     
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+    }
+ li a:hover {
+  text-decoration: underline;
+}
+
+    .heading {
+      text-align: center;
+      font-size: 36px;
+      margin: 30px 10px;
+    }
+
+    .subheading {
+      text-align: center;
+      font-size: 20px;
+      color: #666;
+      margin-bottom: 40px;
+    }
+
+    .rooms-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      padding: 20px 40px;
+      gap: 20px;
+    }
+
+    .room-card {
+      flex: 1 1 300px;
+      background-color: #e6f0fa;
+      border: 2px solid #2c3e50;
+      border-radius: 10px;
+      padding: 20px;
+      color: #2c3e50;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .room-card:hover {
+      transform: scale(1.02);
+    }
+
+    .room-card h2 {
+      margin-top: 0;
+      font-size: 22px;
+    }
+
+    .room-card ul {
+      padding-left: 20px;
+    }
+
+    .book-now-wrapper {
+      display: flex;
+      justify-content: center;
+      margin: 40px 0 60px;
+    }
+
+    .book-now-button {
+      padding: 14px 32px;
+      font-size: 18px;
+      background-color: #003366 ;
+      color: #fff;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .book-now-button:hover {
+      background-color: #1a252f;
+    }
+    .page-container {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    main {
+      flex: 1;
+      
+    }
+    footer {
+      background-color: #003366;
+      color: #f5f5f5;
+      text-align: center;
+      padding: 20px 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-container">
+    <main>
+     <nav>
+    <h1>Lakeview Haveli</h1>
+    <ul>
+      <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="rooms.html">Rooms</a></li>
+        <li><a href="amenities.html">Amenities</a></li>
+        <li><a href="nearby.html">Nearby Attractions</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="dining.html">Dining</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="booking.html">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <h1 class="heading">Rooms & Suites</h1>
+  <p class="subheading">Discover comfort and luxury at Lakeview Haveli</p>
+
+  <div class="rooms-container">
+    <div class="room-card">
+      <h2>Deluxe Room</h2>
+      <ul>
+        <li>King-sized Bed</li>
+        <li>Lake View Balcony</li>
+        <li>Air Conditioning</li>
+        <li>Free Wi-Fi</li>
+        <li>Mini Fridge & Coffee Maker</li>
+      </ul>
+    </div>
+
+    <div class="room-card">
+      <h2>Heritage Suite</h2>
+      <ul>
+        <li>Antique Decor</li>
+        <li>Spacious Living Area</li>
+        <li>Private Terrace</li>
+        <li>24/7 Room Service</li>
+        <li>Complimentary Breakfast</li>
+      </ul>
+    </div>
+
+    <div class="room-card">
+      <h2>Family Room</h2>
+      <ul>
+        <li>2 Queen Beds</li>
+        <li>Kid-Friendly Amenities</li>
+        <li>LED TV & OTT Access</li>
+        <li>Attached Bathroom</li>
+        <li>Daily Housekeeping</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="book-now-wrapper">
+    <a href="booking.html">
+      <button class="book-now-button">Book Your Stay</button>
+    </a>
+  </div>
+
+
+      
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Lakeview Haveli. All rights reserved.</p>
+      <p>📍 Udaipur, Rajasthan | 📞 +91-9558140536 | 📧 info@lakeviewhaveli.com</p>
+    </footer>
+  </div>
+</body>
+</html>

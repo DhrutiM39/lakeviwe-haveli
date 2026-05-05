@@ -1,0 +1,155 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background-color: #fdfaf6;
+  color: #003366;
+}
+
+.navbar {
+  background-color: #003366;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  flex-wrap: wrap;
+}
+
+.navbar .brand {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.navbar .nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 16px;
+}
+
+.navbar .nav-links {
+  display: flex;
+  flex-wrap: wrap;
+}
+ .nav-links a:hover {
+  text-decoration: underline;
+}
+
+
+.hero-section {
+ 
+  background-size: cover;
+  background-position: center;
+  height: 200px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.hero-text {
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  padding: 20px 30px;
+  border-radius: 10px;
+}
+
+.content {
+  padding: 30px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.content h2 {
+  color: #003366;
+}
+
+ul li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+a {
+  color: #003366;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  position: sticky;
+  bottom: 0;
+  width: 100%;
+}
+.event-section {
+  background-color: #fff7ef;
+  padding: 10px 10px 20px 20px;
+  text-align: center;
+  margin-top: 0;
+}
+
+.event-section h2 {
+  font-size: 28px;
+  color: #003366;
+  margin-bottom: 30px;
+}
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Fixed 4 columns */
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.event-card {
+  background-color: #fdf3e7;
+  border: 2px solid #003366;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 2px 4px 10px #003366;
+  transition: transform 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+}
+
+.event-card h3 {
+  color: #003366;
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.event-card p {
+  font-size: 15px;
+  color: #003366;
+  line-height: 1.6;
+}
+
+.cta-text {
+  margin-top: 40px;
+  font-size: 16px;
+  color: #003366;
+}
+
+.cta-text a {
+  color: #003366;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.cta-text a:hover {
+  text-decoration: underline;
+}
+

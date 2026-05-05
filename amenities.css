@@ -1,0 +1,172 @@
+/* Base font and colors */
+body {
+  font-family: 'Georgia', serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #002d62;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 30px;
+}
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+}
+.nav-links li a.active,
+.nav-links li a:hover {
+  text-decoration: underline;
+}
+.book-btn {
+  background-color: #b88c63;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+/* Section Titles */
+h2 {
+  text-align: center;
+  color: #1a1a1a;
+  font-size: 30px;
+  margin-top: 40px;
+}
+
+/* Amenities */
+.amenities-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 30px;
+  gap: 20px;
+}
+.amenity-box {
+  background-color: #e6f0ff;
+  border: 1px solid #1c4b82;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
+.amenity-box h3 {
+  color: #002d62;
+  margin-bottom: 10px;
+}
+
+/* FAQs */
+.faq-section {
+  background-color: #ffffff;
+  padding: 40px;
+  margin: 40px;
+  border-top: 2px solid #ccc;
+}
+.faq {
+  margin-bottom: 25px;
+}
+.faq h4 {
+  font-size: 18px;
+  color: #154360;;
+  margin-bottom: 8px;
+}
+.faq p {
+  margin: 0;
+  font-size: 16px;
+  color: #444;
+}
+
+/* Footer */
+footer {
+  background-color: #002d62;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+/* FAQ Form Section */
+.faq-form-section {
+  background-color: #f9f9f9;
+  padding: 40px 20px;
+  text-align: center;
+  border-top: 2px solid #ccc;
+}
+
+.faq-form-section h2 {
+  color: #206590;
+  font-size: 28px;
+  margin-bottom: 10px;
+  font-family: 'Georgia', serif;
+}
+
+.faq-form-section p {
+  color: #154360;;
+  font-size: 16px;
+  margin-bottom: 30px;
+  font-family: 'Cambria', serif;
+}
+
+.faq-form {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.faq-form label {
+  display: block;
+  margin-bottom: 6px;
+  color: #154360;;
+  font-weight: bold;
+}
+
+.faq-form input,
+.faq-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: 'Georgia', serif;
+}
+
+.faq-form button {
+  padding: 10px 20px;
+  background-color: #154360;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  font-family: 'Cambria', serif;
+  transition: background-color 0.3s ease;
+}
+
+.faq-form button:hover {
+  background-color: #1a5276;
+}
+
+.book-now-btn {
+  background-color: white;
+  color: #002d62;;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  font-family: 'Cambria', serif;
+}
